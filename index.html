@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfare - Find a place to stay</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav">
+    <a class="name" href="index.html">Wayfare</a>
+    <nav class="nav-links">
+      <a href="#destinations">Destinations</a>
+      <a href="#">Stays</a>
+      <a href="booking.html">Book</a>
+      <a href="#deals">Deals</a>
+      <a href="#why">Why Wayfare</a>
+    </nav>
+    <div class="sign">
+      <a class="btn btn-ghost" href="#">Sign in</a>
+      <a class="btn btn-solid" href="#">Register</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <h1>Your room is waiting.<br>Pick the city.</h1>
+      <p class="hero-sub">Compare stays, see the total price up front, and cancel free on most bookings.</p>
+
+      <form class="search">
+        <label class="field">
+          <span>Where to</span>
+          <input type="text" placeholder="City, hotel or landmark" required>
+        </label>
+        <label class="field">
+          <span>Check-in</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span>Check-out</span>
+          <input type="date">
+        </label>
+        <label class="field">
+          <span>Guests</span>
+          <select>
+            <option>1 adult</option>
+            <option selected>2 adults</option>
+            <option>2 adults, 1 child</option>
+            <option>4 adults</option>
+          </select>
+        </label>
+        <button class="btn btn-accent search-btn" type="submit">Search stays</button>
+      </form>
+    </section>
+
+    <!-- Destinations -->
+    <section class="section" id="destinations">
+      <h2>Popular right now</h2>
+      <p class="section-sub">Cities travelers are booking this month.</p>
+      <div class="places">
+        <a class="place p1" href="#"><div><strong>Goa</strong><small>1,240 stays</small></div></a>
+        <a class="place p2" href="#"><div><strong>Jaipur</strong><small>860 stays</small></div></a>
+        <a class="place p3" href="#"><div><strong>Manali</strong><small>530 stays</small></div></a>
+        <a class="place p4" href="#"><div><strong>Kochi</strong><small>410 stays</small></div></a>
+        <a class="place p5" href="#"><div><strong>Udaipur</strong><small>390 stays</small></div></a>
+      </div>
+    </section>
+
+    <!-- Deals -->
+    <section class="section" id="deals">
+      <h2>Deals for this weekend</h2>
+      <p class="section-sub">Prices are per night and include taxes.</p>
+      <div class="resort">
+
+        <article class="card">
+          <div class="card-img img1"><span class="tag">20% off</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Spark Resort</h3>
+              <span class="rating">8.9</span>
+            </div>
+            <p class="meta">Calangute, Goa</p>
+            <p class="perks">Pool, breakfast included, free cancellation</p>
+            <p class="price"><strong>₹4,599</strong> <small>per night</small></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img img2"><span class="tag">Last 2 rooms</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Haveli Rang Mahal</h3>
+              <span class="rating">9.2</span>
+            </div>
+            <p class="meta">Old City, Jaipur</p>
+            <p class="perks">Rooftop view, spa, airport pickup</p>
+            <p class="price"><strong>₹4,896</strong> <small>per night</small></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img img3"></div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Pine Ridge Lodge</h3>
+              <span class="rating">8.6</span>
+            </div>
+            <p class="meta">Old Manali</p>
+            <p class="perks">Mountain view, fireplace, free parking</p>
+            <p class="price"><strong>₹5,999</strong> <small>per night</small></p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-img img4"><span class="tag">15% off</span></div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3>Backwater Villa</h3>
+              <span class="rating">9.0</span>
+            </div>
+            <p class="meta">Fort Kochi</p>
+            <p class="perks">Private deck, kitchen, free Wi-Fi</p>
+            <p class="price"><strong>₹3,650</strong> <small>per night</small></p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    
+    <section class="section why" id="why">
+      <h2>Booking, without the surprises</h2>
+      <div class="whyfare">
+        <div>
+          <h3>Total price first</h3>
+          <p>Taxes and fees are in the price you see. No extra charges at checkout.</p>
+        </div>
+        <div>
+          <h3>Free cancellation</h3>
+          <p>Change plans up to 24 hours before check-in on most stays.</p>
+        </div>
+        <div>
+          <h3>Reviews from real guests</h3>
+          <p>Only people who stayed can rate a hotel.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Wayfare. All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
